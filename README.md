@@ -42,6 +42,7 @@ Daily DSA practice and coding interview preparation.
 | [0234-palindrome-linked-list](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0496-next-greater-element-i) |
 | [0901-online-stock-span](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0901-online-stock-span) |
+| [1006-clumsy-factorial](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1006-clumsy-factorial) |
 | [1441-build-an-array-with-stack-operations](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1441-build-an-array-with-stack-operations) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Simulation
@@ -49,6 +50,7 @@ Daily DSA practice and coding interview preparation.
 | ------- |
 | [0067-add-binary](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0258-add-digits) |
+| [1006-clumsy-factorial](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1006-clumsy-factorial) |
 | [1441-build-an-array-with-stack-operations](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1441-build-an-array-with-stack-operations) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2073-time-needed-to-buy-tickets](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/2073-time-needed-to-buy-tickets) |
@@ -109,6 +111,7 @@ Daily DSA practice and coding interview preparation.
 | [0231-power-of-two](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0263-ugly-number) |
+| [1006-clumsy-factorial](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1006-clumsy-factorial) |
 | [2965-find-missing-and-repeated-values](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/2965-find-missing-and-repeated-values) |
 ## Array
 |  |
