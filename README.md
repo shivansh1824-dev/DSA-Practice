@@ -121,6 +121,7 @@ Daily DSA practice and coding interview preparation.
 | [0027-remove-element](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0027-remove-element) |
 | [0049-group-anagrams](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0053-maximum-subarray) |
+| [0063-unique-paths-ii](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -202,6 +203,7 @@ Daily DSA practice and coding interview preparation.
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0063-unique-paths-ii) |
 | [0073-set-matrix-zeroes](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0695-max-area-of-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0733-flood-fill) |
@@ -271,6 +273,7 @@ Daily DSA practice and coding interview preparation.
 | [0032-longest-valid-parentheses](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0070-climbing-stairs) |
 | [0392-is-subsequence](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0392-is-subsequence) |
 ## String Matching
