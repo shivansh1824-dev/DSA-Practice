@@ -325,6 +325,7 @@ Daily DSA practice and coding interview preparation.
 | [0543-diameter-of-binary-tree](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0543-diameter-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0733-flood-fill) |
+| [1971-find-if-path-exists-in-graph](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -346,6 +347,7 @@ Daily DSA practice and coding interview preparation.
 | [0199-binary-tree-right-side-view](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0199-binary-tree-right-side-view) |
 | [0695-max-area-of-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0733-flood-fill) |
+| [1971-find-if-path-exists-in-graph](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 ## Database
 |  |
 | ------- |
@@ -400,8 +402,13 @@ Daily DSA practice and coding interview preparation.
 |  |
 | ------- |
 | [0695-max-area-of-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0695-max-area-of-island) |
+| [1971-find-if-path-exists-in-graph](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 ## Combinatorics
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0062-unique-paths) |
+## Graph Theory
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
