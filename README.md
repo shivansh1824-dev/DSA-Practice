@@ -127,6 +127,7 @@ Daily DSA practice and coding interview preparation.
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0088-merge-sorted-array) |
+| [0130-surrounded-regions](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0134-gas-station) |
 | [0162-find-peak-element](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0162-find-peak-element) |
 | [0238-product-of-array-except-self](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0238-product-of-array-except-self) |
@@ -209,6 +210,7 @@ Daily DSA practice and coding interview preparation.
 | ------- |
 | [0063-unique-paths-ii](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0063-unique-paths-ii) |
 | [0073-set-matrix-zeroes](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0073-set-matrix-zeroes) |
+| [0130-surrounded-regions](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0130-surrounded-regions) |
 | [0695-max-area-of-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1020-number-of-enclaves) |
@@ -327,6 +329,7 @@ Daily DSA practice and coding interview preparation.
 | [0094-binary-tree-inorder-traversal](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0101-symmetric-tree](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0130-surrounded-regions](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0130-surrounded-regions) |
 | [0144-binary-tree-preorder-traversal](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0199-binary-tree-right-side-view) |
@@ -355,6 +358,7 @@ Daily DSA practice and coding interview preparation.
 | [0101-symmetric-tree](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0130-surrounded-regions](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0199-binary-tree-right-side-view) |
 | [0210-course-schedule-ii](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0210-course-schedule-ii) |
 | [0695-max-area-of-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0695-max-area-of-island) |
@@ -415,6 +419,7 @@ Daily DSA practice and coding interview preparation.
 ## Union-Find
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0130-surrounded-regions) |
 | [0695-max-area-of-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0695-max-area-of-island) |
 | [1020-number-of-enclaves](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1020-number-of-enclaves) |
 | [1631-path-with-minimum-effort](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1631-path-with-minimum-effort) |
