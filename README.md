@@ -146,6 +146,7 @@ Daily DSA practice and coding interview preparation.
 | [1441-build-an-array-with-stack-operations](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1441-build-an-array-with-stack-operations) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1480-running-sum-of-1d-array) |
+| [1631-path-with-minimum-effort](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1631-path-with-minimum-effort) |
 | [1732-find-the-highest-altitude](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1732-find-the-highest-altitude) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1848-minimum-distance-to-the-target-element) |
 | [2073-time-needed-to-buy-tickets](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/2073-time-needed-to-buy-tickets) |
@@ -193,6 +194,7 @@ Daily DSA practice and coding interview preparation.
 | [0162-find-peak-element](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0162-find-peak-element) |
 | [0287-find-the-duplicate-number](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0704-binary-search) |
+| [1631-path-with-minimum-effort](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1631-path-with-minimum-effort) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -207,6 +209,7 @@ Daily DSA practice and coding interview preparation.
 | [0073-set-matrix-zeroes](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0695-max-area-of-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0733-flood-fill) |
+| [1631-path-with-minimum-effort](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1631-path-with-minimum-effort) |
 | [2965-find-missing-and-repeated-values](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/2965-find-missing-and-repeated-values) |
 ## Design
 |  |
@@ -238,6 +241,7 @@ Daily DSA practice and coding interview preparation.
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0239-sliding-window-maximum) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1631-path-with-minimum-effort](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1631-path-with-minimum-effort) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -325,6 +329,7 @@ Daily DSA practice and coding interview preparation.
 | [0543-diameter-of-binary-tree](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0543-diameter-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0733-flood-fill) |
+| [1631-path-with-minimum-effort](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
@@ -347,6 +352,7 @@ Daily DSA practice and coding interview preparation.
 | [0199-binary-tree-right-side-view](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0199-binary-tree-right-side-view) |
 | [0695-max-area-of-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0733-flood-fill) |
+| [1631-path-with-minimum-effort](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 ## Database
 |  |
@@ -402,6 +408,7 @@ Daily DSA practice and coding interview preparation.
 |  |
 | ------- |
 | [0695-max-area-of-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0695-max-area-of-island) |
+| [1631-path-with-minimum-effort](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 ## Combinatorics
 |  |
@@ -411,4 +418,8 @@ Daily DSA practice and coding interview preparation.
 |  |
 | ------- |
 | [1971-find-if-path-exists-in-graph](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1971-find-if-path-exists-in-graph) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [1631-path-with-minimum-effort](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1631-path-with-minimum-effort) |
 <!---LeetCode Topics End-->
