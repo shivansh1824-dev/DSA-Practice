@@ -150,6 +150,7 @@ Daily DSA practice and coding interview preparation.
 | [1631-path-with-minimum-effort](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1631-path-with-minimum-effort) |
 | [1732-find-the-highest-altitude](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1732-find-the-highest-altitude) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1848-minimum-distance-to-the-target-element) |
+| [2050-parallel-courses-iii](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/2050-parallel-courses-iii) |
 | [2073-time-needed-to-buy-tickets](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/2073-time-needed-to-buy-tickets) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
@@ -282,6 +283,7 @@ Daily DSA practice and coding interview preparation.
 | [0063-unique-paths-ii](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0070-climbing-stairs) |
 | [0392-is-subsequence](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0392-is-subsequence) |
+| [2050-parallel-courses-iii](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/2050-parallel-courses-iii) |
 ## String Matching
 |  |
 | ------- |
@@ -426,6 +428,7 @@ Daily DSA practice and coding interview preparation.
 | ------- |
 | [0210-course-schedule-ii](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0210-course-schedule-ii) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1971-find-if-path-exists-in-graph) |
+| [2050-parallel-courses-iii](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/2050-parallel-courses-iii) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
@@ -434,4 +437,9 @@ Daily DSA practice and coding interview preparation.
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0210-course-schedule-ii) |
+| [2050-parallel-courses-iii](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/2050-parallel-courses-iii) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [2050-parallel-courses-iii](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/2050-parallel-courses-iii) |
 <!---LeetCode Topics End-->
