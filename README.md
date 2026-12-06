@@ -142,6 +142,7 @@ Daily DSA practice and coding interview preparation.
 | [0724-find-pivot-index](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0733-flood-fill) |
 | [0977-squares-of-a-sorted-array](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0977-squares-of-a-sorted-array) |
+| [1020-number-of-enclaves](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1020-number-of-enclaves) |
 | [1109-corporate-flight-bookings](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1109-corporate-flight-bookings) |
 | [1441-build-an-array-with-stack-operations](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1441-build-an-array-with-stack-operations) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -209,6 +210,7 @@ Daily DSA practice and coding interview preparation.
 | [0073-set-matrix-zeroes](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0695-max-area-of-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1020-number-of-enclaves) |
 | [1631-path-with-minimum-effort](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1631-path-with-minimum-effort) |
 | [2965-find-missing-and-repeated-values](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/2965-find-missing-and-repeated-values) |
 ## Design
@@ -330,6 +332,7 @@ Daily DSA practice and coding interview preparation.
 | [0543-diameter-of-binary-tree](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0543-diameter-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1020-number-of-enclaves) |
 | [1631-path-with-minimum-effort](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
@@ -354,6 +357,7 @@ Daily DSA practice and coding interview preparation.
 | [0210-course-schedule-ii](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0210-course-schedule-ii) |
 | [0695-max-area-of-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1020-number-of-enclaves) |
 | [1631-path-with-minimum-effort](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 ## Database
@@ -410,6 +414,7 @@ Daily DSA practice and coding interview preparation.
 |  |
 | ------- |
 | [0695-max-area-of-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0695-max-area-of-island) |
+| [1020-number-of-enclaves](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1020-number-of-enclaves) |
 | [1631-path-with-minimum-effort](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 ## Combinatorics
