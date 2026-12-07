@@ -148,6 +148,7 @@ Daily DSA practice and coding interview preparation.
 | [1441-build-an-array-with-stack-operations](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1441-build-an-array-with-stack-operations) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1480-running-sum-of-1d-array) |
+| [1514-path-with-maximum-probability](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1514-path-with-maximum-probability) |
 | [1631-path-with-minimum-effort](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1631-path-with-minimum-effort) |
 | [1732-find-the-highest-altitude](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1732-find-the-highest-altitude) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1848-minimum-distance-to-the-target-element) |
@@ -246,6 +247,7 @@ Daily DSA practice and coding interview preparation.
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0239-sliding-window-maximum) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1514-path-with-maximum-probability](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1514-path-with-maximum-probability) |
 | [1631-path-with-minimum-effort](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1631-path-with-minimum-effort) |
 ## Monotonic Queue
 |  |
@@ -432,11 +434,13 @@ Daily DSA practice and coding interview preparation.
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0210-course-schedule-ii) |
+| [1514-path-with-maximum-probability](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1514-path-with-maximum-probability) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [2050-parallel-courses-iii](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/2050-parallel-courses-iii) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
+| [1514-path-with-maximum-probability](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1514-path-with-maximum-probability) |
 | [1631-path-with-minimum-effort](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1631-path-with-minimum-effort) |
 ## Topological Sort
 |  |
@@ -447,4 +451,8 @@ Daily DSA practice and coding interview preparation.
 |  |
 | ------- |
 | [2050-parallel-courses-iii](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/2050-parallel-courses-iii) |
+## Shortest Path
+|  |
+| ------- |
+| [1514-path-with-maximum-probability](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1514-path-with-maximum-probability) |
 <!---LeetCode Topics End-->
