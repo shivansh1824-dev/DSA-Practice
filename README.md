@@ -142,6 +142,7 @@ Daily DSA practice and coding interview preparation.
 | [0704-binary-search](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0733-flood-fill) |
+| [0827-making-a-large-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0827-making-a-large-island) |
 | [0977-squares-of-a-sorted-array](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1020-number-of-enclaves](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1020-number-of-enclaves) |
 | [1109-corporate-flight-bookings](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1109-corporate-flight-bookings) |
@@ -214,6 +215,7 @@ Daily DSA practice and coding interview preparation.
 | [0130-surrounded-regions](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0130-surrounded-regions) |
 | [0695-max-area-of-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0733-flood-fill) |
+| [0827-making-a-large-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0827-making-a-large-island) |
 | [1020-number-of-enclaves](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1020-number-of-enclaves) |
 | [1631-path-with-minimum-effort](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1631-path-with-minimum-effort) |
 | [2965-find-missing-and-repeated-values](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/2965-find-missing-and-repeated-values) |
@@ -339,6 +341,7 @@ Daily DSA practice and coding interview preparation.
 | [0543-diameter-of-binary-tree](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0543-diameter-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0733-flood-fill) |
+| [0827-making-a-large-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0827-making-a-large-island) |
 | [1020-number-of-enclaves](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1020-number-of-enclaves) |
 | [1631-path-with-minimum-effort](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1971-find-if-path-exists-in-graph) |
@@ -365,6 +368,7 @@ Daily DSA practice and coding interview preparation.
 | [0210-course-schedule-ii](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0210-course-schedule-ii) |
 | [0695-max-area-of-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0733-flood-fill) |
+| [0827-making-a-large-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0827-making-a-large-island) |
 | [1020-number-of-enclaves](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1020-number-of-enclaves) |
 | [1631-path-with-minimum-effort](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1971-find-if-path-exists-in-graph) |
@@ -423,6 +427,7 @@ Daily DSA practice and coding interview preparation.
 | ------- |
 | [0130-surrounded-regions](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0130-surrounded-regions) |
 | [0695-max-area-of-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0695-max-area-of-island) |
+| [0827-making-a-large-island](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/0827-making-a-large-island) |
 | [1020-number-of-enclaves](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1020-number-of-enclaves) |
 | [1631-path-with-minimum-effort](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shivansh1824-dev/DSA-Practice/tree/master/1971-find-if-path-exists-in-graph) |
